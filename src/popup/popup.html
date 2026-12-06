@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouTube Auto Skip</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="brand-mark" aria-hidden="true">▶</span>
+        <div><h1>YouTube Auto Skip</h1><p>Playback preferences</p></div>
+      </header>
+      <label class="setting"><span><strong>Extension</strong><small>Enable automatic actions</small></span><input id="enabled" type="checkbox"></label>
+      <label class="setting"><span><strong>Skip ads</strong><small>Click skip when YouTube offers it</small></span><input id="autoSkipAds" type="checkbox"></label>
+      <label class="setting"><span><strong>Next video</strong><small>Advance at an unambiguous next control</small></span><input id="autoNext" type="checkbox"></label>
+      <label class="setting"><span><strong>Survey entry</strong><small>Open a labeled survey control only</small></span><input id="autoSurvey" type="checkbox"></label>
+      <section class="status"><span class="status-dot" aria-hidden="true"></span><span id="contentStatus">Open YouTube to check status</span></section>
+      <section class="counter"><span><strong>Browser click attempts</strong><small>Clicks dispatched to detected skip buttons</small></span><b id="adsSkipped">0</b></section>
+      <footer>v0.3.0 · Survey is off by default</footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

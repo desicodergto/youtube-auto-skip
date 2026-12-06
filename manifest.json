@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Auto Skip",
+  "version": "0.3.0",
+  "description": "Automatically clicks YouTube's available ad skip controls.",
+  "permissions": ["storage", "debugger"],
+  "host_permissions": ["https://www.youtube.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": [
+        "src/content/control-matcher.js",
+        "src/content/ad-detector.js",
+        "src/content/skip-controller.js",
+        "src/content/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "src/popup/popup.html",
+    "default_title": "YouTube Auto Skip"
+  },
+  "background": {
+    "service_worker": "src/background/service-worker.js"
+  }
+}
