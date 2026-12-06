@@ -9,7 +9,7 @@ A lightweight Chrome Manifest V3 extension that clicks YouTube's available skip-
 
 - **Version:** `0.3.0`
 - **Author:** Kumar
-- **License:** Not specified
+- **License:** [MIT](LICENSE)
 - **Package:** `youtube-auto-skip`
 
 ## Features

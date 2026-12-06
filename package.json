@@ -4,7 +4,7 @@
   "description": "A lightweight Chrome extension that automatically clicks available YouTube skip controls.",
   "private": true,
   "author": "Kumar",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+ssh://git@github.com/desicodergto/youtube-auto-skip.git"
