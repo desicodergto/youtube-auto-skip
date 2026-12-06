@@ -23,7 +23,6 @@ function renderStatus(status) {
   document.getElementById("contentStatus").textContent = statusLabels[status] || "Open YouTube to check status";
 }
 
-/** Loads saved preferences and the lifetime skip count into the popup. */
 /** Loads saved preferences and counters into the popup. */
 function loadPopup() {
   chrome.storage.local.get({ enabled: true, autoSkipAds: true, autoNext: false, autoSurvey: false, adsSkipped: 0, contentStatus: "" }, (stored) => {
@@ -36,7 +35,6 @@ function loadPopup() {
   });
 }
 
-/** Saves a preference whenever its checkbox changes. */
 /** Saves a changed checkbox preference to local storage. */
 function savePreference(event) {
   chrome.storage.local.set({ [event.currentTarget.id]: event.currentTarget.checked });
